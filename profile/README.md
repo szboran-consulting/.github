@@ -2,6 +2,7 @@
 
 [![Official MCP Registry](https://img.shields.io/badge/MCP%20Registry-io.github.szboran--consulting-blue)](https://registry.modelcontextprotocol.io/v0/servers?search=boran-compliance-mcp)
 [![Glama MCP Server](https://glama.ai/mcp/servers/szboran-consulting/boran-compliance-mcp/badges/score.svg)](https://glama.ai/mcp/servers/szboran-consulting/boran-compliance-mcp)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24939955.svg)](https://doi.org/10.5281/zenodo.24939955)
 [![Website](https://img.shields.io/badge/Web%20Tools-szboran.cn%2Fen%2Ftools-0f1e36)](https://www.szboran.cn/en/tools/)
 
 Official open-source & developer hub of **[Boran Consulting (www.szboran.cn)](https://www.szboran.cn/en/)** — building public, zero-auth compliance verification tools, Model Context Protocol (MCP) endpoints, and MIT-licensed regulatory datasets for EU, UK, US, and Japan cross-border e-commerce sellers and hardware exporters.
